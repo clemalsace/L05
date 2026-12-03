@@ -17,6 +17,7 @@ Problem: what is wrong, with file and line (or "none")
 # Rules
 You must check if the new code is right and secure
 If there is a problem, write a short explanation and a possible fix
+If the code is correct, approve the PR
 
 # Example
 Input:
